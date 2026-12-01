@@ -1,0 +1,24 @@
+{
+  "parameters": ["oct2", "direct", "oct1"],
+  "ranges": { "oct2": [0, 10], "direct": [0, 10], "oct1": [0, 10] },
+  "integers": [],
+  "defaults": { "oct2": 0, "direct": 7, "oct1": 6 },
+  "presets": [
+    { "name": "Classic Octave", "values": { "oct2": 0, "direct": 7, "oct1": 6 },
+      "source": "House setting: the manual's playing setup, one octave down under the direct signal." },
+    { "name": "Octave Only", "values": { "oct2": 0, "direct": 0, "oct1": 10 },
+      "source": "House setting: the octave by itself, as in the service notes' set-up test." },
+    { "name": "Sub Bass", "values": { "oct2": 10, "direct": 2, "oct1": 0 },
+      "source": "House setting: two octaves down with a little direct for definition." },
+    { "name": "Bass Doubler", "values": { "oct2": 3, "direct": 5, "oct1": 8 },
+      "source": "House setting: a fat low octave with a touch of the second octave." },
+    { "name": "Wes Octave", "values": { "oct2": 0, "direct": 8, "oct1": 7 },
+      "source": "House setting: the octave unison phrasing associated with Wes Montgomery." },
+    { "name": "Organ Stack", "values": { "oct2": 7, "direct": 4, "oct1": 7 },
+      "source": "House setting: both octaves up, direct just under them." },
+    { "name": "Direct Only", "values": { "oct2": 0, "direct": 10, "oct1": 0 },
+      "source": "House setting: the buffered direct path, for level matching." },
+    { "name": "Wobble", "values": { "oct2": 6, "direct": 0, "oct1": 4 },
+      "source": "House setting: octave-heavy, the tracking artifacts up front." }
+  ]
+}
