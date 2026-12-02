@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dataforte-audio/site-spec/v1/plugin.schema.json",
+  "schema_version": 1,
+  "id": "understudy",
+  "name": "Understudy",
+  "tagline": "The OC-2's flip-flop divider, not a square-wave synth",
+  "categories": [
+    "pitch-octave"
+  ],
+  "tags": [
+    "octave",
+    "analog",
+    "monophonic",
+    "oc-2"
+  ],
+  "features": [
+    "4013 flip-flops switching a 2SK30 JFET every second cycle",
+    "Both octaves keep the guitar's harmonics, so it plays like a guitar",
+    "The traced fundamental extractor and its 5% hysteresis comparators",
+    "Levels calibrated to the service notes' set-up table"
+  ],
+  "based_on": {
+    "circuit": "OC-2 Octave",
+    "year": 1982,
+    "maker": "BOSS",
+    "note": "After the May 1982 service notes, including the monophonic tracking chain."
+  },
+  "status": "stable",
+  "hero": "images/hero.png",
+  "hero_alt": "Understudy at its default settings",
+  "gallery": [],
+  "demos": [],
+  "presets_file": "presets.json",
+  "attribution": [
+    {
+      "name": "DPF",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/DISTRHO/DPF"
+    },
+    {
+      "name": "Faust",
+      "license": "GPL-2.0-or-later",
+      "url": "https://faust.grame.fr"
+    }
+  ],
+  "links": {}
+}
